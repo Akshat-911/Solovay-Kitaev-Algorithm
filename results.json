@@ -1,0 +1,23 @@
+[
+  {
+    "depth": 0,
+    "hardware": 0.013671875,
+    "simulator": 0.017578125,
+    "fidelity": 0.9619397662556429,
+    "gates": 0
+  },
+  {
+    "depth": 1,
+    "hardware": 0.0234375,
+    "simulator": 0.0,
+    "fidelity": 0.03806023374435652,
+    "gates": 16
+  },
+  {
+    "depth": 2,
+    "hardware": 0.0546875,
+    "simulator": 0.0546875,
+    "fidelity": 0.9619397662556294,
+    "gates": 96
+  }
+]
